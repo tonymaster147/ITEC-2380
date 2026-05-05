@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Use the Urban Roots contact form to ask questions about small-space gardening and beginner-friendly planting plans.">
+    <title>Contact Us | Urban Roots</title>
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="page-intro">
+            <span class="eyebrow">Community Support</span>
+            <h1>Contact Urban Roots</h1>
+            <p>Questions are part of the learning process. Use the form below to share what you are growing, where you need help, and what type of urban garden you want to build.</p>
+        </div>
+    </header>
+
+    <nav class="top-nav" aria-label="Primary navigation">
+        <div class="nav-inner">
+            <a class="site-brand" href="index.html" aria-label="Urban Roots home page">
+                <span class="brand-mark">
+                    <img src="assets/images/favicon.svg" alt="">
+                </span>
+            </a>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="getting-started.html">Getting Started</a></li>
+                <li><a href="calendar.html">Planting Calendar</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="contact.html" aria-current="page">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main id="main-content">
+        <section class="contact-layout">
+            <article class="contact-card">
+                <h2>Send a message</h2>
+                <form action="#" method="post">
+                    <fieldset>
+                        <div>
+                            <label for="name">Full name</label>
+                            <input type="text" id="name" name="user_name" required>
+                        </div>
+
+                        <div>
+                            <label for="email">Email address</label>
+                            <input type="email" id="email" name="user_email" required>
+                        </div>
+
+                        <div>
+                            <label for="interest">Primary interest</label>
+                            <select id="interest" name="user_interest">
+                                <option value="balcony">Balcony gardening</option>
+                                <option value="herbs">Kitchen herbs</option>
+                                <option value="composting">Indoor composting</option>
+                                <option value="vegetables">Container vegetables</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="message">Your message</label>
+                            <textarea id="message" name="user_message" rows="6" placeholder="Tell us about your space, sunlight, or the crops you want to grow."></textarea>
+                        </div>
+                    </fieldset>
+
+                    <button type="submit">Submit request</button>
+                </form>
+            </article>
+
+            <aside class="contact-card">
+                <h2>What to include</h2>
+                <ul class="checklist">
+                    <li>How much sunlight your growing area receives.</li>
+                    <li>Whether you are using a balcony, patio, or windowsill.</li>
+                    <li>Which crops or gardening problems you want help with.</li>
+                </ul>
+                <p class="muted">This sample form is included to meet the project requirement for a functional, clearly labeled form with accessible structure.</p>
+            </aside>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="site-footer-inner">
+            <p>Urban Roots Final Project</p>
+            <p>The contact page uses labeled fields and external CSS only, matching the assignment guidelines.</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Tomato vine illustration</title>
+  <desc id="desc">A close-up illustration of cherry tomatoes growing on a vine.</desc>
+  <rect width="800" height="600" fill="#eef7ef"/>
+  <rect x="0" y="440" width="800" height="160" fill="#e5dcc7"/>
+  <path d="M120 430c100-200 210-250 330-250 90 0 150 20 230 70" fill="none" stroke="#2c5b45" stroke-width="16" stroke-linecap="round"/>
+  <path d="M196 332c-38-44-18-96 34-116" fill="none" stroke="#4f8a68" stroke-width="10" stroke-linecap="round"/>
+  <path d="M312 270c-26-42 4-94 50-110" fill="none" stroke="#4f8a68" stroke-width="10" stroke-linecap="round"/>
+  <path d="M470 240c-12-44 24-94 76-108" fill="none" stroke="#4f8a68" stroke-width="10" stroke-linecap="round"/>
+  <g fill="#cc5b43">
+    <circle cx="228" cy="360" r="42"/>
+    <circle cx="310" cy="322" r="38"/>
+    <circle cx="392" cy="298" r="44"/>
+    <circle cx="500" cy="272" r="40"/>
+    <circle cx="594" cy="280" r="34"/>
+  </g>
+  <g fill="#4f8a68">
+    <path d="M228 310l10 18 20-6-10 18 14 14-20-4-14 16-4-20-20-4 18-10-2-22z"/>
+    <path d="M310 278l8 14 18-5-9 16 12 12-17-3-12 14-4-18-17-4 15-9-1-17z"/>
+    <path d="M392 244l10 18 20-6-10 18 14 14-20-4-14 16-4-20-20-4 18-10-2-22z"/>
+    <path d="M500 222l8 14 18-5-9 16 12 12-17-3-12 14-4-18-17-4 15-9-1-17z"/>
+    <path d="M594 238l8 14 18-5-9 16 12 12-17-3-12 14-4-18-17-4 15-9-1-17z"/>
+  </g>
+</svg>

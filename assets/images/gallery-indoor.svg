@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Indoor plant corner illustration</title>
+  <desc id="desc">An indoor corner with hanging planters, leafy ferns, and potted greenery.</desc>
+  <rect width="800" height="600" fill="#f2f7f0"/>
+  <rect x="0" y="430" width="800" height="170" fill="#e9e0d2"/>
+  <rect x="90" y="80" width="620" height="260" rx="24" fill="#ffffff"/>
+  <rect x="130" y="120" width="260" height="180" rx="18" fill="#d9eadb"/>
+  <rect x="520" y="84" width="10" height="150" fill="#244d3a"/>
+  <rect x="610" y="84" width="10" height="130" fill="#244d3a"/>
+  <ellipse cx="525" cy="255" rx="58" ry="28" fill="#c27d47"/>
+  <ellipse cx="615" cy="230" rx="48" ry="24" fill="#b66f42"/>
+  <rect x="170" y="350" width="120" height="90" rx="16" fill="#cb8450"/>
+  <rect x="340" y="328" width="130" height="112" rx="16" fill="#b66f42"/>
+  <rect x="540" y="360" width="110" height="80" rx="16" fill="#cb8450"/>
+  <g fill="#4f8a68">
+    <circle cx="190" cy="330" r="24"/>
+    <circle cx="230" cy="316" r="26"/>
+    <circle cx="270" cy="332" r="24"/>
+    <circle cx="365" cy="302" r="28"/>
+    <circle cx="410" cy="286" r="28"/>
+    <circle cx="447" cy="304" r="24"/>
+    <circle cx="500" cy="214" r="20"/>
+    <circle cx="525" cy="196" r="22"/>
+    <circle cx="550" cy="214" r="20"/>
+    <circle cx="592" cy="194" r="18"/>
+    <circle cx="615" cy="178" r="20"/>
+    <circle cx="638" cy="194" r="18"/>
+    <circle cx="558" cy="338" r="22"/>
+    <circle cx="595" cy="324" r="24"/>
+    <circle cx="628" cy="338" r="22"/>
+  </g>
+</svg>

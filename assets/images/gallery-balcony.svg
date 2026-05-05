@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Balcony planter illustration</title>
+  <desc id="desc">A balcony garden with a planter box and leafy green vegetables.</desc>
+  <rect width="800" height="600" fill="#edf5ef"/>
+  <rect x="0" y="430" width="800" height="170" fill="#e8dfcf"/>
+  <rect x="90" y="80" width="620" height="290" rx="26" fill="#fdfcf8"/>
+  <rect x="130" y="120" width="220" height="160" rx="18" fill="#d9eadb"/>
+  <rect x="420" y="130" width="230" height="22" rx="11" fill="#4f8a68" opacity=".55"/>
+  <rect x="420" y="174" width="180" height="22" rx="11" fill="#4f8a68" opacity=".55"/>
+  <rect x="140" y="350" width="520" height="20" rx="10" fill="#244d3a"/>
+  <rect x="180" y="370" width="440" height="26" rx="10" fill="#c27d47"/>
+  <rect x="188" y="396" width="424" height="80" rx="12" fill="#b66f42"/>
+  <g fill="#4f8a68">
+    <circle cx="240" cy="356" r="24"/>
+    <circle cx="290" cy="342" r="26"/>
+    <circle cx="350" cy="350" r="24"/>
+    <circle cx="430" cy="334" r="28"/>
+    <circle cx="494" cy="346" r="26"/>
+    <circle cx="560" cy="338" r="24"/>
+  </g>
+  <g stroke="#244d3a" stroke-width="6" stroke-linecap="round">
+    <path d="M240 390v-34"/>
+    <path d="M290 388v-44"/>
+    <path d="M350 392v-38"/>
+    <path d="M430 390v-52"/>
+    <path d="M494 394v-44"/>
+    <path d="M560 390v-48"/>
+  </g>
+</svg>
